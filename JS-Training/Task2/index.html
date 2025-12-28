@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="./assets/style.css" />
+    <title>NW25-L2-Task2</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- ========================= Task 1 (Dark/Light) ===================== -->
+      <h4>Dark-Light Mode</h4>
+      -------------------------
+      <div class="task task-one">
+        <div class="task-one-container">
+          <button class="theme-toggle-btn">
+            <img
+              class="theme-icon"
+              src="./assets/images/icons/sun.svg"
+              alt="Theme Icon"
+            />
+          </button>
+          <h1>Hello World</h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas,
+            voluptates.
+          </p>
+        </div>
+      </div>
+      <!-- ========================= Task 2 (Change Theme) ===================== -->
+      <div class="task task-two">
+        <h4>Change Theme</h4>
+        -------------------------
+        <div class="task-two-container">
+          <div class="color-options">
+            <div id="color-db" class="color-box"></div>
+            <div id="color-3c" class="color-box"></div>
+            <div id="color-71" class="color-box"></div>
+            <div id="color-0f" class="color-box"></div>
+          </div>
+          <div class="theme-preview">
+            <h2>Hello World</h2>
+            <p>
+              This is a preview area. Click a color on the left to change my
+              text color.
+            </p>
+          </div>
+        </div>
+      </div>
+      <!-- ========================= Task 3 (Accordion) ====================== -->
+      <div class="task task-three">
+        <h4>Accordion</h4>
+        -------------------------
+        <div class="accordion-container">
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>what is HTML ?</span>
+              <span class="accordion-arrow"></span>
+            </div>
+            <div class="accordion-body">
+              <p>
+                HTML (HyperText Markup Language) is the standard markup language
+                for documents designed to be displayed in a web browser.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>what is CSS ?</span>
+              <span class="accordion-arrow"></span>
+            </div>
+            <div class="accordion-body">
+              <p>
+                CSS (Cascading Style Sheets) is a style sheet language used for
+                describing the presentation of a document written in a markup
+                language like HTML.
+              </p>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <div class="accordion-header">
+              <span>what is JS ?</span>
+              <span class="accordion-arrow"></span>
+            </div>
+            <div class="accordion-body">
+              <p>
+                JavaScript, often abbreviated as JS, is a programming language
+                that conforms to the ECMAScript specification.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ========================= Task 4 (Text Editor) =========================== -->
+      <div class="task task-four">
+        <h4>Text Editor</h4>
+        -------------------------
+        <div class="editor-container">
+          <div class="editor-toolbar">
+            <button data-command="clear">C</button>
+            <button data-command="increase-size">A+</button>
+            <button data-command="decrease-size">A-</button>
+            <button data-command="bold">B</button>
+            <button data-command="italic">I</button>
+            <button data-command="justifyLeft">L</button>
+            <button data-command="justifyCenter">C</button>
+            <button data-command="justifyRight">R</button>
+            <input
+              type="color"
+              data-command="foreColor"
+              class="editor-color-picker"
+            />
+          </div>
+          <div id="editable-area" class="editable-area" contenteditable="true">
+            Start typing here...
+          </div>
+        </div>
+      </div>
+      <!-- ========================= Task 5 (choose product) ================= -->
+      <div class="task task-five">
+        <h4>choose product</h4>
+        -------------------------
+        <div class="product-viewer-container">
+          <div class="product-thumbnails">
+            <img
+              src="./assets/images/f1.png"
+              alt="Product 1"
+              class="thumbnail-img active-thumbnail"
+            />
+            <img
+              src="./assets/images/f2.png"
+              alt="Product 2"
+              class="thumbnail-img"
+            />
+            <img
+              src="./assets/images/f3.png"
+              alt="Product 3"
+              class="thumbnail-img"
+            />
+            <img
+              src="./assets/images/f4.png"
+              alt="Product 4"
+              class="thumbnail-img"
+            />
+          </div>
+          <div class="product-main-view">
+            <img
+              src="./assets/images/f1.png"
+              id="main-product-image"
+              alt="Main Product"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="./assets/script.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,282 @@
+:root {
+  --background-color: #000;
+  --text-color: #fff;
+}
+
+.light-mode {
+  --background-color: #fff;
+  --text-color: #000;
+}
+
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+.task {
+  border-bottom: 2px solid #ddd;
+  padding: 30px 0;
+}
+
+/* ========================= Task 1 ===================== */
+.task-one-container {
+  position: relative;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  padding: 80px 40px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.task-one-container h1 {
+  margin-bottom: 1rem;
+}
+
+.theme-toggle-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.theme-icon {
+  width: 24px;
+  height: 24px;
+  filter: var(--text-color) invert(1);
+}
+
+.light-mode .theme-icon {
+
+  filter: none;
+
+}
+
+
+
+/* ========================= Task 2 ===================== */
+.task-two-container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.color-options {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.color-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.color-box:hover {
+  transform: scale(1.1);
+}
+
+#color-db { background-color: #3498db; }
+#color-3c { background-color: #e74c3c; }
+#color-71 { background-color: #2ecc71; }
+#color-0f { background-color: #f1c40f; }
+
+.theme-preview {
+  flex-grow: 1;
+  height: 300px;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  color: #3498db;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  transition: color 0.3s ease;
+}
+
+.theme-preview h2 {
+  margin-bottom: 1rem;
+}
+
+/* ========================= Task 3 ===================== */
+.accordion-container {
+  background-color: #4c3a69;
+  border-radius: 10px;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0;
+}
+
+.accordion-item {
+  background-color: #58508c;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.accordion-item:last-child {
+  margin-bottom: 0;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  cursor: pointer;
+}
+
+.accordion-arrow {
+  width: 10px;
+  height: 10px;
+  border-left: 5px solid #fff;
+  border-bottom: 5px solid #fff;
+  transform: rotate(-45deg);
+  transition: transform 0.3s ease;
+}
+
+.accordion-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  padding: 0 15px;
+}
+
+.accordion-body p {
+  padding-bottom: 15px;
+}
+
+.accordion-item.active .accordion-body {
+  max-height: 100px;
+}
+
+.accordion-item.active .accordion-arrow {
+  transform: rotate(135deg);
+}
+
+/* ========================= Task 4 ===================== */
+.editor-container {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 0;
+}
+
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  border-radius: 8px 8px 0 0;
+}
+
+.editor-toolbar button {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  width: auto;
+  height: 30px;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.editor-toolbar button:hover {
+  background: #eee;
+}
+
+.editor-color-picker {
+  border: none;
+  background: none;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+.editable-area {
+  min-height: 200px;
+  padding: 15px;
+  outline: none;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.editable-area.editor-bold {
+  font-weight: bold;
+}
+
+.editable-area.editor-italic {
+  font-style: italic;
+}
+
+/* ========================= Task 5 ===================== */
+.product-viewer-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  max-width: 800px;
+  margin: 0;
+}
+
+.product-thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.thumbnail-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 2px solid #ddd;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.thumbnail-img:hover {
+  border-color: #999;
+}
+
+.thumbnail-img.active-thumbnail {
+  border-color: #6a5acd;
+}
+
+.product-main-view {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#main-product-image {
+  max-width: 100%;
+  max-height: 400px;
+  border-radius: 8px;
+}
+
+
